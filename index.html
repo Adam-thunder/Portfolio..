@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aathavan V.S | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --light:#e6e6e6;
+  --dark:#0b0b0b;
+  --card:#ffffff;
+  --muted:#6f6f6f;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins",sans-serif;
+}
+
+html{ scroll-behavior:smooth; }
+
+body{
+  background:var(--light);
+  color:#000;
+}
+
+/* NAVBAR */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  z-index:1000;
+  background:rgba(0,0,0,.85);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 20px;
+}
+
+nav strong{ color:#fff; }
+
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:25px;
+}
+
+nav a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:500;
+}
+
+.contact-btn{
+  background:#fff;
+  color:#000;
+  padding:8px 18px;
+  border-radius:25px;
+  font-weight:600;
+}
+
+/* HAMBURGER */
+.menu-btn{
+  display:none;
+  font-size:1.5rem;
+  color:#fff;
+  cursor:pointer;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:1.1fr 1fr;
+}
+
+.hero-left{
+  padding:140px 80px;
+}
+
+.hero-left h4{
+  font-weight:400;
+  margin-bottom:15px;
+}
+
+.hero-left h1{
+  font-size:clamp(2.5rem,5vw,4rem);
+  line-height:1.1;
+  margin-bottom:10px;
+}
+
+.hero-left p{
+  color:var(--muted);
+  font-weight:500;
+}
+
+.socials{
+  display:flex;
+  gap:15px;
+  margin-top:35px;
+}
+
+.socials a{
+  width:48px;
+  height:48px;
+  background:#d9d9d9;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:12px;
+  text-decoration:none;
+  color:#000;
+  font-weight:600;
+}
+
+/* HERO RIGHT */
+.hero-right{
+  background:var(--dark);
+  clip-path:polygon(10% 0,100% 0,100% 100%,0 100%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.hero-right img{
+  max-width:90%;
+  max-height:85vh;
+  object-fit:contain;
+}
+
+/* SECTIONS */
+section{
+  padding:100px 80px;
+}
+
+.section-title{
+  font-size:clamp(1.8rem,4vw,2.2rem);
+  margin-bottom:40px;
+}
+
+/* ABOUT */
+.about{ background:#f4f4f4; }
+
+.about p{
+  max-width:900px;
+  color:#444;
+  line-height:1.8;
+}
+
+/* SKILLS */
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+
+.skill-card{
+  background:#fff;
+  padding:30px;
+  border-radius:18px;
+}
+
+/* PROJECTS */
+.projects{ background:#f4f4f4; }
+
+.project-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.project-card{
+  background:#fff;
+  padding:30px;
+  border-radius:18px;
+}
+
+/* CONTACT */
+.contact{
+  background:#0b0b0b;
+  color:#fff;
+  text-align:center;
+}
+
+/* MOBILE FIXES */
+@media(max-width:900px){
+  .hero{
+    grid-template-columns:1fr;
+  }
+
+  .hero-left{
+    padding:120px 30px 60px;
+    text-align:center;
+  }
+
+  .hero-right{
+    clip-path:none;
+    padding:40px 0;
+  }
+
+  .socials{
+    justify-content:center;
+  }
+
+  section{
+    padding:80px 30px;
+  }
+}
+
+@media(max-width:600px){
+  nav ul{
+    display:none;
+  }
+
+  .menu-btn{
+    display:block;
+  }
+
+  .skills-grid,
+  .project-grid{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <strong>AVS</strong>
+    <div class="menu-btn">☰</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Portfolio</a></li>
+      <li><a class="contact-btn" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <h4>Hi, I am</h4>
+    <h1>Aathavan<br>V.S</h1>
+    <p>ECE Student / Embedded & Software Enthusiast</p>
+
+    <div class="socials">
+      <a href="#">@</a>
+      <a href="#">GH</a>
+      <a href="#">IN</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img src="adam.png" alt="Profile Image">
+  </div>
+</div>
+
+<section class="about" id="about">
+  <h2 class="section-title">About Me</h2>
+  <p>
+    Second-year B.Tech ECE student at SRM TRP Engineering College, Tiruchirappalli.
+    Passionate about embedded systems, electronics, and practical problem-solving
+    through real-world projects.
+  </p>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card"><strong>Programming:</strong><br>C, C++, Python</div>
+    <div class="skill-card"><strong>Web:</strong><br>HTML, CSS, JavaScript</div>
+    <div class="skill-card"><strong>Core ECE:</strong><br>Arduino, Embedded, IoT, PCB Basics</div>
+    <div class="skill-card"><strong>Tools:</strong><br>VS Code, GitHub, Proteus</div>
+    <div class="skill-card"><strong>Soft Skills:</strong><br>Communication, Teamwork</div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="project-grid">
+    <div class="project-card">
+      <strong>SAR-X Disaster Drone</strong>
+      <p>Disaster monitoring & rescue system.</p>
+    </div>
+    <div class="project-card">
+      <strong>Agrinova</strong>
+      <p>AI-powered agriculture assistant.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Contact</h2>
+  <p>Email: vsaathavan1@gmail.com</p>
+</section>
+
+</body>
+</html>
